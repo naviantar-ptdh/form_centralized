@@ -33,12 +33,11 @@ creds = Credentials.from_service_account_file(
 
 client = gspread.authorize(creds)
 
-spreadsheet = client.open(
-    "Centralized Recruitment Database"
+spreadsheet = client.open_by_key(
+    "1q_PGc35Ya8KHKsGhcjRfkf4SJ9iDjVSyBPpoN8VW7YU"
 )
-
 worksheet = spreadsheet.worksheet(
-    "master_recruitment"
+    "rec_progress"
 )
 
 # =========================================================
